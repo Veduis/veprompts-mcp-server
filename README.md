@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23840519.svg)](https://doi.org/10.5281/zenodo.23840519)
 [![PyPI](https://img.shields.io/pypi/v/veprompts-mcp.svg)](https://pypi.org/project/veprompts-mcp/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-veduis-veprompts-mcp-server-9523d6cc/badge.svg)](https://www.tensorblock.co/mcp/servers/github-veduis-veprompts-mcp-server-9523d6cc)
+
 
 Official Model Context Protocol (MCP) server that exposes the [VePrompts](https://veprompts.com/) library to AI clients such as Claude Desktop, Cursor, VS Code, and Cline. It provides eight tools and three read-only resources:
 
